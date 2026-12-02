@@ -144,6 +144,8 @@ The shared looped architecture uses approximately 9B distinct parameters. With 4
 
 ## Get Started
 
+**AMD Radeon on Linux** · [Run Loop-9B with ROCm and llama.cpp](docs/inference_rocm.md).
+
 ### Model Weights
 
 | Weights | Download | Files |

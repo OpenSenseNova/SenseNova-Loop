@@ -1,5 +1,7 @@
 # Local inference
 
+**AMD Radeon on Linux** · See the [ROCm guide for the Loop-9B release](inference_rocm.md).
+
 The repository provides an installable Python package, a `sensenova-loop` CLI,
 and runnable [text](../examples/text/inference.py) and
 [VQA](../examples/vqa/inference.py) examples. The organization follows

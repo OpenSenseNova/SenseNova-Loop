@@ -1,5 +1,7 @@
 # 本地推理
 
+**AMD Radeon（Linux）** · 正式版 Loop-9B 的运行步骤见 [ROCm 指南](inference_rocm_CN.md)。
+
 仓库提供可安装的 Python 包、`sensenova-loop` 命令行工具，以及可运行的
 [文本](../examples/text/inference.py)和[视觉问答](../examples/vqa/inference.py)示例。
 组织方式参考 [SenseNova-U1](https://github.com/OpenSenseNova/SenseNova-U1)；
