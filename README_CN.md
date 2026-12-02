@@ -143,6 +143,8 @@ Looped Transformer 展现出良好的性能扩展潜力，为模型能力提升�
 
 ## Get Started
 
+**AMD Radeon（Linux）** · [使用 ROCm 和 llama.cpp 运行 Loop-9B](docs/inference_rocm_CN.md)。
+
 ### 模型权重
 
 | 权重 | 下载 | 文件说明 |
